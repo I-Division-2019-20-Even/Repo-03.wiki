@@ -23,7 +23,19 @@ Normally balancing bots use motors and gyros,but my minimal bot uses just servos
 
 ![ultrasonic sensor bot](https://www.robotshop.com/community/uploads/robots/m/i/mikerr/imported/c3c322172fb74c58b003f51996b3ac96/full.jpg?v=20180913173633)
 
-[view page](https://www.robotshop.com/community/robots/show/balancing-bot-with-ultrasonic-sensor-no-gyros)                               
+[view page](https://www.robotshop.com/community/robots/show/balancing-bot-with-ultrasonic-sensor-no-gyros)
+
+## Aurdino Based Self Balancing Platform
+* Nowadays Self-stabilizing platform finds its use in various applications from as simple as camera stabilization to surgery platforms. It can also be used in ships or vehicles to develop self-leveling anti motion sickness seats, or making Earthquake proof buildings this same mechanism is also used inself balancing scooter also known as hoverboard . The applications can be unlimited and depends upon your imagination.
+Over here we will show you how to make your own one axis Self-stabilizing platform. You can modify the project and you two motors to make a two axis Self-stabilizing platform.
+
+![http://www.dnatechindia.com/image/catalog/arduino-self-stabaiizing-platform.jpg](http://www.dnatechindia.com/image/catalog/arduino-self-stabaiizing-platform.jpg)
+
+[https://youtu.be/2kD8k4qUK1Y](https://youtu.be/2kD8k4qUK1Y) 
+
+[view page](https://www.dnatechindia.com/arduino-self-stabilizing-platform.html)
+
+                              
 
 ## DIY Projects.
 * Page link
