@@ -76,7 +76,7 @@ Chassis:  Another place where you should not compromise is with your bots chassi
 |7.|4mm MDF board|![https://images-na.ssl-images-amazon.com/images/I/414fl9Q9P8L._SX466_.jpg](https://images-na.ssl-images-amazon.com/images/I/414fl9Q9P8L._SX466_.jpg)
 |8.|150mm M5 threaded rods|![http://www.zeppy.io/l.php?u=EQsfZWYkYor1G2pem4pTaSMcU6HP_SLASH_O0tygR8jqVF7R8imrUYsLBOljrm3Msj6vKtehEoHOJzbwSnPbMTLLQQLFqiyjDMdA69dgM4skNaQ9Ud1AJB0SE0UfWGjepSg71MMVrgA_PLUS_FfKSbSDzWDvayBnQzGqMcCG0MfGkjakMbvGYmyjWJsBtVyDY_PLUS_tgBkBbYu2](http://www.zeppy.io/l.php?u=EQsfZWYkYor1G2pem4pTaSMcU6HP_SLASH_O0tygR8jqVF7R8imrUYsLBOljrm3Msj6vKtehEoHOJzbwSnPbMTLLQQLFqiyjDMdA69dgM4skNaQ9Ud1AJB0SE0UfWGjepSg71MMVrgA_PLUS_FfKSbSDzWDvayBnQzGqMcCG0MfGkjakMbvGYmyjWJsBtVyDY_PLUS_tgBkBbYu2)
 |9.|some nuts and bolts|![https://5.imimg.com/data5/KN/HE/MY-6906151/fan-shafts-250x250.jpg](https://5.imimg.com/data5/KN/HE/MY-6906151/fan-shafts-250x250.jpg)
-|10|jumper|
+|10|jumper wires|![https://images-na.ssl-images-amazon.com/images/I/816-FhWxCnL._SL1500_.jpg](https://images-na.ssl-images-amazon.com/images/I/816-FhWxCnL._SL1500_.jpg)|
 
 
 ## Direct Solution Available For The Need Statement
