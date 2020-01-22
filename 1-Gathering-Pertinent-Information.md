@@ -2,7 +2,7 @@
 ## Need Statement
 Tony automation is an automation based company which is engaged in designing machines that balance a platform for various purposes like carrying objects from one place to another and holding mobile phones. It is now looking to expand it for other applicatio
 ## Introduction
-* The field of robotics has dominated the minds of people around the world. It was actually the dream of humans to create such a machine that replicates them in every aspect of daily life. Such a machine that reflects their thoughts, gestures, postures and perform the daily life activities. 
+* The fields of robotics has dominated the minds of people around the world. It was actually the dream of humans to create such a machine that replicates them in every aspect of daily life. Such a machine that reflects their thoughts, gestures, postures and perform the daily life activities. 
 * Development in this field for a last couple of decades has transformed dreams into reality. With the use of efficient microcontrollers and sensitive sensors has helped a lot in achieving this milestone. Now robots can be seen in our daily life. 
 * Robotics has been advancing in the recent years with the development of systems bearing more and more complicated designs and handling complicated tasks.
 *  Self Balancing Robot is one such step which promotes that a robot should be able to have locomotion using the balancing capabilities just as the humans also possess.
@@ -33,11 +33,15 @@ Normally balancing bots use motors and gyros,but my minimal bot uses just servos
 
 [https://www.instructables.com/id/Arduino-Self-Balancing-Robot-1/](https://www.instructables.com/id/Arduino-Self-Balancing-Robot-1/)
 
+
 * Video link
 
 [https://youtu.be/9W5S5nqRegU](https://youtu.be/9W5S5nqRegU)
 
 [https://youtu.be/wxJkYuq5Jdw](https://youtu.be/wxJkYuq5Jdw)
+
+## Components And Sub Components
+
 
                               
 
@@ -55,3 +59,20 @@ Normally balancing bots use motors and gyros,but my minimal bot uses just servos
 |7.|4mm MDF board|
 |8.|150mm M5 threaded rods|
 |9.|some nuts and bolts|
+
+## Direct Solution Available For The Need Statement
+
+![https://maker.pro/storage/d1d3c0e/d1d3c0e19bf7ee3f06511ee60e4f378b.jpeg](https://maker.pro/storage/d1d3c0e/d1d3c0e19bf7ee3f06511ee60e4f378b.jpeg)
+
+[view page](https://maker.pro/arduino/projects/build-arduino-self-balancing-robot)
+
+## Links Of Online-market,Various labs And Companies Which Gives Ideas or Hint  Which Can Be Helpfull For Our Project
+
+[https://www.amazon.in/MakeBlock-Project-Self-balancing-Robot/dp/B071HY4TBV/ref=sr_1_2?crid=1QYY94A53FCH1&keywords=self+balancing+robot&qid=1579674678&sprefix=self+ba%2Caps%2C491&sr=8-2](https://www.amazon.in/MakeBlock-Project-Self-balancing-Robot/dp/B071HY4TBV/ref=sr_1_2?crid=1QYY94A53FCH1&keywords=self+balancing+robot&qid=1579674678&sprefix=self+ba%2Caps%2C491&sr=8-2)
+
+[https://www.instructables.com/id/Arduino-Self-Balancing-Robot-1/](https://www.instructables.com/id/Arduino-Self-Balancing-Robot-1/)
+
+[https://www.dezeen.com/2016/01/08/ninebot-robot-segway-hoverboard-ces-2016/](https://www.dezeen.com/2016/01/08/ninebot-robot-segway-hoverboard-ces-2016/)
+
+[https://www.amazon.in/Electrobot-Self-Balancing-Accelerometer-Gyroscope-Tutorial/dp/B07MXZYWVP/ref=sr_1_10?crid=1QYY94A53FCH1&keywords=self+balancing+robot&qid=1579674678&sprefix=self+ba%2Caps%2C491&sr=8-1](https://www.amazon.in/Electrobot-Self-Balancing-Accelerometer-Gyroscope-Tutorial/dp/B07MXZYWVP/ref=sr_1_10?crid=1QYY94A53FCH1&keywords=self+balancing+robot&qid=1579674678&sprefix=self+ba%2Caps%2C491&sr=8-1)
+
