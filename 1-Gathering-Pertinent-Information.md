@@ -49,3 +49,17 @@ Over here we will show you how to make your own one axis Self-stabilizing platfo
 [https://youtu.be/9W5S5nqRegU](https://youtu.be/9W5S5nqRegU)
 
 [https://youtu.be/wxJkYuq5Jdw](https://youtu.be/wxJkYuq5Jdw)
+
+#components required 
+
+|S.No.|components|source|
+|----|-----|-----|
+|1.|Arduino Nano|
+|2.|MPU605 Gyro sensor|
+|3.|Nema 17 Stepper motors|
+|4.|100mm Wheels|
+|5.|A4988 Stepper driver IC|
+|6.|HC-05 Bluetooth module|
+|7.|4mm MDF board|
+|8.|150mm M5 threaded rods|
+|9.|some nuts and bolts|
