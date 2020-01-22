@@ -45,7 +45,7 @@ Normally balancing bots use motors and gyros,but my minimal bot uses just servos
 |S.No.|components|Figure|
 |----|-----|-----|
 |1.|Arduino Nano|![https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTo3HmbOtDGsMFGE_y8NyeAbTqbfXAJuhcHPe8c7jJKiRQKZOAAgw&s](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTo3HmbOtDGsMFGE_y8NyeAbTqbfXAJuhcHPe8c7jJKiRQKZOAAgw&s)
-|2.|MPU605 Gyro sensor|[https://www.electronicwings.com/public/images/user_images/images/Sensor%20%26%20Modules/MPU6050/MPU6050%20Module.jpg](https://www.electronicwings.com/public/images/user_images/images/Sensor%20%26%20Modules/MPU6050/MPU6050%20Module.jpg)
+|2.|MPU605 Gyro sensor|![https://www.electronicwings.com/public/images/user_images/images/Sensor%20%26%20Modules/MPU6050/MPU6050%20Module.jpg](https://www.electronicwings.com/public/images/user_images/images/Sensor%20%26%20Modules/MPU6050/MPU6050%20Module.jpg)
 |3.|Nema 17 Stepper motors|![https://robu.in/wp-content/uploads/2017/12/ROBU-5.jpg](https://robu.in/wp-content/uploads/2017/12/ROBU-5.jpg)
 |4.|100mm Wheels|![https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTu4asgjBU_CB_rUjiUl0lfrE8fx0tA74vMALm8lgwtvw6g3aAn2g&s](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTu4asgjBU_CB_rUjiUl0lfrE8fx0tA74vMALm8lgwtvw6g3aAn2g&s)
 |5.|A4988 Stepper driver IC|![https://5.imimg.com/data5/GZ/LX/HA/SELLER-3139576/stepper-motor-driver-module-a4988-500x500.jpg](https://5.imimg.com/data5/GZ/LX/HA/SELLER-3139576/stepper-motor-driver-module-a4988-500x500.jpg)
