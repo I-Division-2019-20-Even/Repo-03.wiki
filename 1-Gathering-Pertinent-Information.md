@@ -116,3 +116,40 @@ Chassis:  Another place where you should not compromise is with your bots chassi
 |6|HC-5 Bluetooth Module|230|
 |7|Jumper Wires|90-120|
 
+
+## REFERENCE LINKS:
+1. [https://circuitdigest.com/microcontroller-projects/arduino-floor-cleaning-robot](https://circuitdigest.com/microcontroller-projects/arduino-floor-cleaning-robot)
+
+2. [https://youtu.be/9W5S5nqRegU](https://youtu.be/9W5S5nqRegU)
+
+3. [https://youtu.be/wxJkYuq5Jdw](https://youtu.be/wxJkYuq5Jdw)
+
+
+4. [https://electricdiylab.com/diy-self-balancing-robot/](https://electricdiylab.com/diy-self-balancing-robot/)
+
+
+5. [https://create.arduino.cc/projecthub/twob/self-balancing-robot-using-blubug-8894c6?ref=similar&ref_id=143354&offset=3](https://create.arduino.cc/projecthub/twob/self-balancing-robot-using-blubug-8894c6?ref=similar&ref_id=143354&offset=3)
+
+6. [https://www.instructables.com/id/Arduino-Self-Balancing-Robot-1/](https://www.instructables.com/id/Arduino-Self-Balancing-Robot-1/)
+
+7. [https://www.youtube.com/watch?v=fw1NtF192tA](https://www.youtube.com/watch?v=fw1NtF192tA)
+
+
+
+8. [https://maker.pro/arduino/projects/build-arduino-self-balancing-robot](https://maker.pro/arduino/projects/build-arduino-self-balancing-robot)
+
+9. [https://electronicsforu.com/electronics-projects/arduino-self-balancing-robot-segway](https://electronicsforu.com/electronics-projects/arduino-self-balancing-robot-segway)
+
+10. [https://www.hackster.io/mircemk/arduino-self-balancing-robot-with-mpu6050-and-l293-5f9a05](https://www.hackster.io/mircemk/arduino-self-balancing-robot-with-mpu6050-and-l293-5f9a05)
+
+
+11. [http://www.brokking.net/yabr_main.html](http://www.brokking.net/yabr_main.html)
+
+12. [https://engineering.eckovation.com/self-balancing-robot/](https://engineering.eckovation.com/self-balancing-robot/)
+
+
+13. [https://circuitdigest.com/sites/default/files/projectimage_mic/DIY-Self-Balancing-Robot-using-Arduino.jpg](https://circuitdigest.com/sites/default/files/projectimage_mic/DIY-Self-Balancing-Robot-using-Arduino.jpg)
+
+  14. [https://wiki.aalto.fi/display/MEX/Self-balancing+robot](https://wiki.aalto.fi/display/MEX/Self-balancing+robot)
+   
+15. [https://en.wikipedia.org/wiki/Category:Two-wheeled_balancing_robots](https://en.wikipedia.org/wiki/Category:Two-wheeled_balancing_robots)
