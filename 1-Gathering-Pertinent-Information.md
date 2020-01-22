@@ -42,9 +42,17 @@ Normally balancing bots use motors and gyros,but my minimal bot uses just servos
 
 ## Components And Sub Components
 
-
-                              
-
+|S.No.|components|Figure|
+|----|-----|-----|
+|1.|Arduino Nano|![https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTo3HmbOtDGsMFGE_y8NyeAbTqbfXAJuhcHPe8c7jJKiRQKZOAAgw&s](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTo3HmbOtDGsMFGE_y8NyeAbTqbfXAJuhcHPe8c7jJKiRQKZOAAgw&s)
+|2.|MPU605 Gyro sensor|
+|3.|Nema 17 Stepper motors|
+|4.|100mm Wheels|
+|5.|A4988 Stepper driver IC|
+|6.|HC-05 Bluetooth module|
+|7.|4mm MDF board|
+|8.|150mm M5 threaded rods|
+|9.|some nuts and bolts|![https://5.imimg.com/data5/KN/HE/MY-6906151/fan-shafts-250x250.jpg](https://5.imimg.com/data5/KN/HE/MY-6906151/fan-shafts-250x250.jpg)
 
 #components required 
 
