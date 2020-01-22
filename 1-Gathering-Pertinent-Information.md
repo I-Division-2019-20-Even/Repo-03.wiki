@@ -47,11 +47,11 @@ Normally balancing bots use motors and gyros,but my minimal bot uses just servos
 |1.|Arduino Nano|![https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTo3HmbOtDGsMFGE_y8NyeAbTqbfXAJuhcHPe8c7jJKiRQKZOAAgw&s](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTo3HmbOtDGsMFGE_y8NyeAbTqbfXAJuhcHPe8c7jJKiRQKZOAAgw&s)
 |2.|MPU605 Gyro sensor|
 |3.|Nema 17 Stepper motors|
-|4.|100mm Wheels|
-|5.|A4988 Stepper driver IC|
-|6.|HC-05 Bluetooth module|
-|7.|4mm MDF board|
-|8.|150mm M5 threaded rods|
+|4.|100mm Wheels|![https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTu4asgjBU_CB_rUjiUl0lfrE8fx0tA74vMALm8lgwtvw6g3aAn2g&s](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTu4asgjBU_CB_rUjiUl0lfrE8fx0tA74vMALm8lgwtvw6g3aAn2g&s)
+|5.|A4988 Stepper driver IC|![https://5.imimg.com/data5/JE/AF/RV/SELLER-89162497/sd-a4988-0-1-1-800x800-500x500.jpg](https://5.imimg.com/data5/JE/AF/RV/SELLER-89162497/sd-a4988-0-1-1-800x800-500x500.jpg)
+|6.|HC-05 Bluetooth module|![https://gloimg.gbtcdn.com/soa/gb/2015/201507/goods_img_big-v1/1438017193082-P-2853447.jpg](https://gloimg.gbtcdn.com/soa/gb/2015/201507/goods_img_big-v1/1438017193082-P-2853447.jpg)
+|7.|4mm MDF board|![https://images-na.ssl-images-amazon.com/images/I/414fl9Q9P8L._SX466_.jpg](https://images-na.ssl-images-amazon.com/images/I/414fl9Q9P8L._SX466_.jpg)
+|8.|150mm M5 threaded rods|![http://www.zeppy.io/l.php?u=EQsfZWYkYor1G2pem4pTaSMcU6HP_SLASH_O0tygR8jqVF7R8imrUYsLBOljrm3Msj6vKtehEoHOJzbwSnPbMTLLQQLFqiyjDMdA69dgM4skNaQ9Ud1AJB0SE0UfWGjepSg71MMVrgA_PLUS_FfKSbSDzWDvayBnQzGqMcCG0MfGkjakMbvGYmyjWJsBtVyDY_PLUS_tgBkBbYu2](http://www.zeppy.io/l.php?u=EQsfZWYkYor1G2pem4pTaSMcU6HP_SLASH_O0tygR8jqVF7R8imrUYsLBOljrm3Msj6vKtehEoHOJzbwSnPbMTLLQQLFqiyjDMdA69dgM4skNaQ9Ud1AJB0SE0UfWGjepSg71MMVrgA_PLUS_FfKSbSDzWDvayBnQzGqMcCG0MfGkjakMbvGYmyjWJsBtVyDY_PLUS_tgBkBbYu2)
 |9.|some nuts and bolts|![https://5.imimg.com/data5/KN/HE/MY-6906151/fan-shafts-250x250.jpg](https://5.imimg.com/data5/KN/HE/MY-6906151/fan-shafts-250x250.jpg)
 
 #components required 
