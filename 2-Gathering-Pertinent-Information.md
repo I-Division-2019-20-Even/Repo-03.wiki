@@ -16,45 +16,74 @@ The platform inclination is sensed by accelerometer and gyroscope sensors and st
 
 ![http://shukra.cedt.iisc.ernet.in/wiki/images/1/1f/BlockDiagram.jpg](http://shukra.cedt.iisc.ernet.in/wiki/images/1/1f/BlockDiagram.jpg)
 
+## Existing Solutions 
 
-4 wheelers..........
+###  Arduino Based Self Balancing Platform
+
+![http://www.dnatechindia.com/image/catalog/arduino-self-stabaiizing-platform.jpg](http://www.dnatechindia.com/image/catalog/arduino-self-stabaiizing-platform.jpg)
+
+[view page](www.dnatechindia.com/arduino-self-stabilizing-platform.html)
+
+### Self Balancing Platform
+
+![https://i.ytimg.com/vi/REePuWXmjSY/maxresdefault.jpg](https://i.ytimg.com/vi/REePuWXmjSY/maxresdefault.jpg)
+
+[view video](https://www.youtube.com/watch?v=REePuWXmjSY)
+
+### Four Wheeled Self Balancing Platform
+
+![https://i.ytimg.com/vi/fw1NtF192tA/maxresdefault.jpg](https://i.ytimg.com/vi/fw1NtF192tA/maxresdefault.jpg)
+
+## Components And Sub Components
+* Arduino UNO
+* GY521 Module: MPU6050 MEMS accelerometer and a MEMS gyro
+* MG-90 Servo Motor
+* Bread Board
+* Various Jumper wires
+* 40 watt Glue Gun
+* Glue stick
+
+### MPU6050 MEMS Sensor
+MPU6050 is a MEMS Sensor with an accelerometer and gyro sensor in a single chip. It is very accurate and has an internal 16-bit ADC for each channel. And the sensors interface easily to Arduino using I2C protocol. 
+MPU6050 Sensor IC requires 3.3 volts. So we are using GY521 Module which contains MPU6050 IC and a 3.3 volt voltage regulator so you can directly provide 5 volt for operation. This module also has internal pull up resistor for I2C communication so you do not need to provide external pull-up resistors.
+### Arduino UNO
+The processing unit or the micro-controller unit takes reading from the sensor and according calculates the angle and accordingly controls the platform with servo motor. 
+Over here we have used Arduino UNO. Instead you can even use Arduino Nano or if you want to reduce cost you can use Arduino Pro Mini.
+### Servo Motor
+For Motors we have decided to use Servo motor as it is very easy to operate and has internal feedback mechanism so no external feedback is required for the platform. Over here we have used MG90 Metal gear Servo Motor. Depending on the weight of the stabilizing platform you can change the motor that you require. Higher torque servo motors like MG995, MG996 can also be used.
+
+## componets
+
+
+
 ## DIY Projects.
 * Page link
 
-[https://electricdiylab.com/diy-self-balancing-robot/](https://electricdiylab.com/diy-self-balancing-robot/)
+[http://shukra.cedt.iisc.ernet.in/edwiki/Self_balancing_platform](http://shukra.cedt.iisc.ernet.in/edwiki/Self_balancing_platform)
 
-[https://www.instructables.com/id/Arduino-Self-Balancing-Robot-1/](https://www.instructables.com/id/Arduino-Self-Balancing-Robot-1/)
+[http://www.diva-portal.org/smash/get/diva2:916229/FULLTEXT01.pdf](http://www.diva-portal.org/smash/get/diva2:916229/FULLTEXT01.pdf)
 
 
 * Video link
 
-[https://youtu.be/9W5S5nqRegU](https://youtu.be/9W5S5nqRegU)
+[https://www.youtube.com/watch?v=fw1NtF192tA](https://www.youtube.com/watch?v=fw1NtF192tA)
 
-[https://youtu.be/wxJkYuq5Jdw](https://youtu.be/wxJkYuq5Jdw)
+[https://www.youtube.com/watch?v=2kD8k4qUK1Y](https://www.youtube.com/watch?v=2kD8k4qUK1Y)
+
+[https://www.youtube.com/watch?v=REePuWXmjSY](https://www.youtube.com/watch?v=REePuWXmjSY)
 
 ## Components And Sub Components
 
 ## REFERENCE LINKS:
 
+1.![http://shukra.cedt.iisc.ernet.in/wiki/images/1/1f/BlockDiagram.jpg](http://shukra.cedt.iisc.ernet.in/wiki/images/1/1f/BlockDiagram.jpg)
 
-1. [https://www.youtube.com/watch?v=2kD8k4qUK1Y](https://www.youtube.com/watch?v=2kD8k4qUK1Y)
+2.[https://www.youtube.com/watch?v=fw1NtF192tA](https://www.youtube.com/watch?v=fw1NtF192tA)
 
-2. [https://www.youtube.com/watch?v=FOzuSi3w5Jg](https://www.youtube.com/watch?v=FOzuSi3w5Jg)
+3[https://www.youtube.com/watch?v=2kD8k4qUK1Y](https://www.youtube.com/watch?v=2kD8k4qUK1Y)
 
-3. [http://shukra.cedt.iisc.ernet.in/edwiki/Self_balancing_platform](http://shukra.cedt.iisc.ernet.in/edwiki/Self_balancing_platform)
+4.[http://www.diva-portal.org/smash/get/diva2:916229/FULLTEXT01.pdf](http://www.diva-portal.org/smash/get/diva2:916229/FULLTEXT01.pdf)
 
-4. [https://hackaday.io/project/162871-self-balancing-platform](https://hackaday.io/project/162871-self-balancing-platform)
+5.[http://shukra.cedt.iisc.ernet.in/edwiki/Self_balancing_platform](http://shukra.cedt.iisc.ernet.in/edwiki/Self_balancing_platform)
 
-5. [https://www.g9toengineering.com/MechatronicsStudio/SelfBalancingPlatform.htm](https://www.g9toengineering.com/MechatronicsStudio/SelfBalancingPlatform.htm)
-
-6. [http://www.diva-portal.org/smash/get/diva2:916229/FULLTEXT01.pdf](http://www.diva-portal.org/smash/get/diva2:916229/FULLTEXT01.pdf)
-
-7. [https://www.dnatechindia.com/arduino-self-stabilizing-platform.html](https://www.dnatechindia.com/arduino-self-stabilizing-platform.html)
-
-8. [https://hackster.imgix.net/uploads/cover_image/file/133603/FullSizeRender%206.jpg?auto=compress%2Cformat&w=900&h=675&fit=min](https://hackster.imgix.net/uploads/cover_image/file/133603/FullSizeRender%206.jpg?auto=compress%2Cformat&w=900&h=675&fit=min)
-
-9. [https://www.amazon.in/VIVE-Balance-Board-Skateboard-Gymnastics/dp/B075Y27ZFK](https://www.amazon.in/VIVE-Balance-Board-Skateboard-Gymnastics/dp/B075Y27ZFK)
-
-10. [https://www.slideshare.net/adeelaaslam1/ppt-two-wheel-self-balancing-robot](https://www.slideshare.net/adeelaaslam1/ppt-two-wheel-self-balancing-robot)
-
-11. [https://link.springer.com/chapter/10.1007/11536444_29](https://link.springer.com/chapter/10.1007/11536444_29)
+6[https://www.youtube.com/watch?v=REePuWXmjSY](https://www.youtube.com/watch?v=REePuWXmjSY)
