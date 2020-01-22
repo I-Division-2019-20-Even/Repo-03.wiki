@@ -72,6 +72,13 @@ Over here we have used Arduino UNO. Instead you can even use Arduino Nano or if 
 ### Servo Motor
 For Motors we have decided to use Servo motor as it is very easy to operate and has internal feedback mechanism so no external feedback is required for the platform. Over here we have used MG90 Metal gear Servo Motor. Depending on the weight of the stabilizing platform you can change the motor that you require. Higher torque servo motors like MG995, MG996 can also be used.
 
+### Chassis:  
+Another place where you should not compromise is with your bots chassis. You can use cardboard, wood, plastic anything that you are good with. But, just make sure the chassis is sturdy and should not wiggle when the bot is trying to balance. I have designed by own chassis on Solidworks inferring from the other bots and 3D printed it. If you have a printer then you can also print the design, the design files will be attached in the upcoming heading.
+
+### Battery: 
+ We need a battery that is as light as possible and the operating voltage should be more than 5V so that we can power our Arduino directly without a boost module. So the ideal choice will be a 7.4V Li-polymer battery. Here, since I had a 7.4V Li-ion battery readily available I have used it. But remember a Li-po is advantageous than Li-ion.
+
+
 ## componets
 |S no.|Components|Discreption|Image|
 |--|----|-----|----|
@@ -80,6 +87,31 @@ For Motors we have decided to use Servo motor as it is very easy to operate and 
 |3|MG-90 Servo Motor|A servo motor is an electrical device which can push or rotate an object with great precision. If you want to rotate and object at some specific angles or distance, then you use servo motor.|![https://robokits.co.in/bmz_cache/2/2668bda6d32cf9b5ed58409e7a292c6b.image.1066x800.jpg](https://robokits.co.in/bmz_cache/2/2668bda6d32cf9b5ed58409e7a292c6b.image.1066x800.jpg)|
 |4|Bread Board|A breadboard is a solderless device for temporary prototype with electronics and test circuit designs. Most electronic components in electronic circuits can be interconnected by inserting their leads or terminals into the holes and then making connections through wires where appropriate.|![https://images-na.ssl-images-amazon.com/images/I/61v36VyBgVL._SX425_.jpg](https://images-na.ssl-images-amazon.com/images/I/61v36VyBgVL._SX425_.jpg)|
 |5|jumper wires| Jumper wires are simply wires that have connector pins at each end, allowing them to be used to connect two points to each other without soldering. Jumper wires are typically used with breadboards and other prototyping tools in order to make it easy to change a circuit as needed. |![https://images-na.ssl-images-amazon.com/images/I/816-FhWxCnL._SL1500_.jpg](https://images-na.ssl-images-amazon.com/images/I/816-FhWxCnL._SL1500_.jpg)|
+
+
+## Direct Solution Available For Need Statement
+![https://i.ytimg.com/vi/REePuWXmjSY/maxresdefault.jpg](https://i.ytimg.com/vi/REePuWXmjSY/maxresdefault.jpg)
+
+## List Of Online-Market, Various Labs And Companies Which Givies Ideas Which Can Be Helpull For Our Project
+
+[https://howtomechatronics.com/projects/diy-arduino-gimbal-self-stabilizing-platform/](https://howtomechatronics.com/projects/diy-arduino-gimbal-self-stabilizing-platform/)
+
+[https://www.youtube.com/watch?v=Y4LAA6hSUyA](https://www.youtube.com/watch?v=Y4LAA6hSUyA)
+
+[https://www.youtube.com/watch?v=2kD8k4qUK1Y](https://www.youtube.com/watch?v=2kD8k4qUK1Y)
+
+[https://www.youtube.com/watch?v=cjV-yDNdeOI](https://www.youtube.com/watch?v=cjV-yDNdeOI)
+
+## Estemated Cost For Components
+|s no.|components|cost in rupees|
+|----|----|----|
+|1|Arduino uno|900|
+|2|MEMS Gyro|350|
+|3|Servo Motor|490|
+|4|100mm wheels|80|
+|5|Bread Board|50|
+|6|Jumper Wires|90-120|
+
 
 
 
