@@ -25,6 +25,15 @@ Normally balancing bots use motors and gyros,but my minimal bot uses just servos
 
 [view page](https://www.robotshop.com/community/robots/show/balancing-bot-with-ultrasonic-sensor-no-gyros)
 
+### Arduino Self Balancing Robot
+Self balancing robot is the bot balance itself on two wheels, by constantly correcting its position.
+A Gyro sensor is used in self balancing robot, which continuously sends the robot orientation data to the controller.
+on the basis of this data controller command the motor to run forward or reverse to maintain the position of robot up straight.
+
+![https://secureservercdn.net/198.71.233.106/k8u.855.myftpupload.com/wp-content/uploads/2019/09/THUMNNNNNN-1024x576.png](https://secureservercdn.net/198.71.233.106/k8u.855.myftpupload.com/wp-content/uploads/2019/09/THUMNNNNNN-1024x576.png)
+
+[view page](https://electricdiylab.com/diy-self-balancing-robot/)
+
 
 ## DIY Projects.
 * Page link
@@ -65,18 +74,18 @@ Battery:  We need a battery that is as light as possible and the operating volta
 
 Chassis:  Another place where you should not compromise is with your bots chassis. You can use cardboard, wood, plastic anything that you are good with. But, just make sure the chassis is sturdy and should not wiggle when the bot is trying to balance. I have designed by own chassis on Solidworks inferring from the other bots and 3D printed it. If you have a printer then you can also print the design, the design files will be attached in the upcoming heading.
 
-|S.No.|components|Figure|
-|----|-----|-----|
-|1.|Arduino Nano|![https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTo3HmbOtDGsMFGE_y8NyeAbTqbfXAJuhcHPe8c7jJKiRQKZOAAgw&s](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTo3HmbOtDGsMFGE_y8NyeAbTqbfXAJuhcHPe8c7jJKiRQKZOAAgw&s)
-|2.|MPU605 Gyro sensor|![https://www.electronicwings.com/public/images/user_images/images/Sensor%20%26%20Modules/MPU6050/MPU6050%20Module.jpg](https://www.electronicwings.com/public/images/user_images/images/Sensor%20%26%20Modules/MPU6050/MPU6050%20Module.jpg)
-|3.|Nema 17 Stepper motors|![https://robu.in/wp-content/uploads/2017/12/ROBU-5.jpg](https://robu.in/wp-content/uploads/2017/12/ROBU-5.jpg)
-|4.|100mm Wheels|![https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTu4asgjBU_CB_rUjiUl0lfrE8fx0tA74vMALm8lgwtvw6g3aAn2g&s](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTu4asgjBU_CB_rUjiUl0lfrE8fx0tA74vMALm8lgwtvw6g3aAn2g&s)
-|5.|A4988 Stepper driver IC|![https://5.imimg.com/data5/GZ/LX/HA/SELLER-3139576/stepper-motor-driver-module-a4988-500x500.jpg](https://5.imimg.com/data5/GZ/LX/HA/SELLER-3139576/stepper-motor-driver-module-a4988-500x500.jpg)
-|6.|HC-05 Bluetooth module|![https://gloimg.gbtcdn.com/soa/gb/2015/201507/goods_img_big-v1/1438017193082-P-2853447.jpg](https://gloimg.gbtcdn.com/soa/gb/2015/201507/goods_img_big-v1/1438017193082-P-2853447.jpg)
-|7.|4mm MDF board|![https://images-na.ssl-images-amazon.com/images/I/414fl9Q9P8L._SX466_.jpg](https://images-na.ssl-images-amazon.com/images/I/414fl9Q9P8L._SX466_.jpg)
-|8.|150mm M5 threaded rods|![http://www.zeppy.io/l.php?u=EQsfZWYkYor1G2pem4pTaSMcU6HP_SLASH_O0tygR8jqVF7R8imrUYsLBOljrm3Msj6vKtehEoHOJzbwSnPbMTLLQQLFqiyjDMdA69dgM4skNaQ9Ud1AJB0SE0UfWGjepSg71MMVrgA_PLUS_FfKSbSDzWDvayBnQzGqMcCG0MfGkjakMbvGYmyjWJsBtVyDY_PLUS_tgBkBbYu2](http://www.zeppy.io/l.php?u=EQsfZWYkYor1G2pem4pTaSMcU6HP_SLASH_O0tygR8jqVF7R8imrUYsLBOljrm3Msj6vKtehEoHOJzbwSnPbMTLLQQLFqiyjDMdA69dgM4skNaQ9Ud1AJB0SE0UfWGjepSg71MMVrgA_PLUS_FfKSbSDzWDvayBnQzGqMcCG0MfGkjakMbvGYmyjWJsBtVyDY_PLUS_tgBkBbYu2)
-|9.|some nuts and bolts|![https://5.imimg.com/data5/KN/HE/MY-6906151/fan-shafts-250x250.jpg](https://5.imimg.com/data5/KN/HE/MY-6906151/fan-shafts-250x250.jpg)
-|10|jumper wires|![https://images-na.ssl-images-amazon.com/images/I/816-FhWxCnL._SL1500_.jpg](https://images-na.ssl-images-amazon.com/images/I/816-FhWxCnL._SL1500_.jpg)|
+|S.No.|components|Discreption|Figure|
+|----|-----|-----|-----|
+|1.|Arduino Nano|Arduino is an open-source hardware and software company, project and user community that ... brace matching, and syntax highlighting, and provides simple one-click mechanisms to compile and upload programs to an Arduino board.|![https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTo3HmbOtDGsMFGE_y8NyeAbTqbfXAJuhcHPe8c7jJKiRQKZOAAgw&s](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTo3HmbOtDGsMFGE_y8NyeAbTqbfXAJuhcHPe8c7jJKiRQKZOAAgw&s)
+|2.|MPU605 Gyro sensor|The MPU 6050 is a 6 DOF (degrees of freedom) or a six-axis IMU sensor, which means that it gives six values as output: three values from the accelerometer and three from the gyroscope. The MPU 6050 is a sensor based on MEMS (micro electro mechanical systems) technology|![https://www.electronicwings.com/public/images/user_images/images/Sensor%20%26%20Modules/MPU6050/MPU6050%20Module.jpg](https://www.electronicwings.com/public/images/user_images/images/Sensor%20%26%20Modules/MPU6050/MPU6050%20Module.jpg)
+|3.|Nema 17 Stepper motors|The stepper motor driver receives step and direction signals from the indexer or control system and converts them into electrical signals to run the step motor. One pulse is required for every step of the motor shaft.|![https://robu.in/wp-content/uploads/2017/12/ROBU-5.jpg](https://robu.in/wp-content/uploads/2017/12/ROBU-5.jpg)
+|4.|100mm Wheels|Wheels reduce friction. Instead of simply sliding over the ground, the wheels dig in and rotate, turning around sturdy rods called axles|![https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTu4asgjBU_CB_rUjiUl0lfrE8fx0tA74vMALm8lgwtvw6g3aAn2g&s](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTu4asgjBU_CB_rUjiUl0lfrE8fx0tA74vMALm8lgwtvw6g3aAn2g&s)
+|5.|A4988 Stepper driver IC|The device has two H-bridge drivers and a microstepping indexer, and is intended to drive a bipolar stepper motor. The output driver block consists of N-channel power MOSFET's configured as full H-bridges to drive the motor windings|![https://5.imimg.com/data5/GZ/LX/HA/SELLER-3139576/stepper-motor-driver-module-a4988-500x500.jpg](https://5.imimg.com/data5/GZ/LX/HA/SELLER-3139576/stepper-motor-driver-module-a4988-500x500.jpg)
+|6.|HC-05 Bluetooth module|HC-05 Bluetooth module provides switching mode between master and slave mode which means it able to use neither receiving nor transmitting data.|![https://gloimg.gbtcdn.com/soa/gb/2015/201507/goods_img_big-v1/1438017193082-P-2853447.jpg](https://gloimg.gbtcdn.com/soa/gb/2015/201507/goods_img_big-v1/1438017193082-P-2853447.jpg)
+|7.|4mm MDF board|Medium density fiberboard (MDF) is a composite product used in many home and professional projects|![https://images-na.ssl-images-amazon.com/images/I/414fl9Q9P8L._SX466_.jpg](https://images-na.ssl-images-amazon.com/images/I/414fl9Q9P8L._SX466_.jpg)
+|8.|150mm M5 threaded rods|A threaded rod, also known as a stud, is a relatively long rod that is threaded on both ends; the thread may extend along the complete length of the rod.|![https://images-na.ssl-images-amazon.com/images/I/6161UqN3yIL._AC_SL1190_.jpg](https://images-na.ssl-images-amazon.com/images/I/6161UqN3yIL._AC_SL1190_.jpg)|
+|9.|some nuts and bolts|A nut is a type of fastener with a threaded hole. Nuts are almost always used in conjunction with a mating bolt to fasten multiple parts together. |![https://5.imimg.com/data5/KN/HE/MY-6906151/fan-shafts-250x250.jpg](https://5.imimg.com/data5/KN/HE/MY-6906151/fan-shafts-250x250.jpg)|
+|10|jumper wires| Jumper wires are simply wires that have connector pins at each end, allowing them to be used to connect two points to each other without soldering. Jumper wires are typically used with breadboards and other prototyping tools in order to make it easy to change a circuit as needed. |![https://images-na.ssl-images-amazon.com/images/I/816-FhWxCnL._SL1500_.jpg](https://images-na.ssl-images-amazon.com/images/I/816-FhWxCnL._SL1500_.jpg)|
 
 
 ## Direct Solution Available For The Need Statement
@@ -94,4 +103,16 @@ Chassis:  Another place where you should not compromise is with your bots chassi
 [https://www.dezeen.com/2016/01/08/ninebot-robot-segway-hoverboard-ces-2016/](https://www.dezeen.com/2016/01/08/ninebot-robot-segway-hoverboard-ces-2016/)
 
 [https://www.amazon.in/Electrobot-Self-Balancing-Accelerometer-Gyroscope-Tutorial/dp/B07MXZYWVP/ref=sr_1_10?crid=1QYY94A53FCH1&keywords=self+balancing+robot&qid=1579674678&sprefix=self+ba%2Caps%2C491&sr=8-1](https://www.amazon.in/Electrobot-Self-Balancing-Accelerometer-Gyroscope-Tutorial/dp/B07MXZYWVP/ref=sr_1_10?crid=1QYY94A53FCH1&keywords=self+balancing+robot&qid=1579674678&sprefix=self+ba%2Caps%2C491&sr=8-1)
+
+
+## Estemated Cost For Components
+|s no.|components|cost in rupees|
+|----|----|----|
+|1|Arduino Nano|500|
+|2|MPU605|150|
+|3|Nema 17 Stepper Motor|490|
+|4|100mm wheels|80|
+|5|A4988 Stepper Driver|95|
+|6|HC-5 Bluetooth Module|230|
+|7|Jumper Wires|90-120|
 
