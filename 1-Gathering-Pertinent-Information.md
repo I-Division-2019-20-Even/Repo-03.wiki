@@ -24,6 +24,21 @@ Normally balancing bots use motors and gyros,but my minimal bot uses just servos
 ![ultrasonic sensor bot](https://www.robotshop.com/community/uploads/robots/m/i/mikerr/imported/c3c322172fb74c58b003f51996b3ac96/full.jpg?v=20180913173633)
 
 [view page](https://www.robotshop.com/community/robots/show/balancing-bot-with-ultrasonic-sensor-no-gyros)
+
+
+## DIY Projects.
+* Page link
+
+[https://electricdiylab.com/diy-self-balancing-robot/](https://electricdiylab.com/diy-self-balancing-robot/)
+
+[https://www.instructables.com/id/Arduino-Self-Balancing-Robot-1/](https://www.instructables.com/id/Arduino-Self-Balancing-Robot-1/)
+
+* Video link
+
+[https://youtu.be/9W5S5nqRegU](https://youtu.be/9W5S5nqRegU)
+
+[https://youtu.be/wxJkYuq5Jdw](https://youtu.be/wxJkYuq5Jdw)
+
                               
 
 
