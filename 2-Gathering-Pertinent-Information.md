@@ -34,6 +34,26 @@ The platform inclination is sensed by accelerometer and gyroscope sensors and st
 
 ![https://i.ytimg.com/vi/fw1NtF192tA/maxresdefault.jpg](https://i.ytimg.com/vi/fw1NtF192tA/maxresdefault.jpg)
 
+
+
+## DIY Projects.
+* Page link
+
+[http://shukra.cedt.iisc.ernet.in/edwiki/Self_balancing_platform](http://shukra.cedt.iisc.ernet.in/edwiki/Self_balancing_platform)
+
+[http://www.diva-portal.org/smash/get/diva2:916229/FULLTEXT01.pdf](http://www.diva-portal.org/smash/get/diva2:916229/FULLTEXT01.pdf)
+
+
+* Video link
+
+[https://www.youtube.com/watch?v=fw1NtF192tA](https://www.youtube.com/watch?v=fw1NtF192tA)
+
+[https://www.youtube.com/watch?v=2kD8k4qUK1Y](https://www.youtube.com/watch?v=2kD8k4qUK1Y)
+
+[https://www.youtube.com/watch?v=REePuWXmjSY](https://www.youtube.com/watch?v=REePuWXmjSY)
+
+
+
 ## Components And Sub Components
 * Arduino UNO
 * GY521 Module: MPU6050 MEMS accelerometer and a MEMS gyro
@@ -59,37 +79,19 @@ For Motors we have decided to use Servo motor as it is very easy to operate and 
 |2|GY521 Module: MPU6050 MEMS accelerometer and a MEMS gyro|MEMS gyroscopes, or strictly speaking MEMS angular rate sensors, are used whenever rate of turn (°/s) sensing is required without a fixed point of reference. ... Silicon Sensing’s MEMS gyros all use the same unique patented VSG resonating ring technology to sense rotation rate|![https://pic-microcontroller.com/wp-content/uploads/2013/09/ST-has-MEMS-gyro-for-more-than.jpg](https://pic-microcontroller.com/wp-content/uploads/2013/09/ST-has-MEMS-gyro-for-more-than.jpg)|
 |3|MG-90 Servo Motor|A servo motor is an electrical device which can push or rotate an object with great precision. If you want to rotate and object at some specific angles or distance, then you use servo motor.|![https://robokits.co.in/bmz_cache/2/2668bda6d32cf9b5ed58409e7a292c6b.image.1066x800.jpg](https://robokits.co.in/bmz_cache/2/2668bda6d32cf9b5ed58409e7a292c6b.image.1066x800.jpg)|
 |4|Bread Board|A breadboard is a solderless device for temporary prototype with electronics and test circuit designs. Most electronic components in electronic circuits can be interconnected by inserting their leads or terminals into the holes and then making connections through wires where appropriate.|![https://images-na.ssl-images-amazon.com/images/I/61v36VyBgVL._SX425_.jpg](https://images-na.ssl-images-amazon.com/images/I/61v36VyBgVL._SX425_.jpg)|
-|
+|5|jumper wires| Jumper wires are simply wires that have connector pins at each end, allowing them to be used to connect two points to each other without soldering. Jumper wires are typically used with breadboards and other prototyping tools in order to make it easy to change a circuit as needed. |![https://images-na.ssl-images-amazon.com/images/I/816-FhWxCnL._SL1500_.jpg](https://images-na.ssl-images-amazon.com/images/I/816-FhWxCnL._SL1500_.jpg)|
 
 
-
-## DIY Projects.
-* Page link
-
-[http://shukra.cedt.iisc.ernet.in/edwiki/Self_balancing_platform](http://shukra.cedt.iisc.ernet.in/edwiki/Self_balancing_platform)
-
-[http://www.diva-portal.org/smash/get/diva2:916229/FULLTEXT01.pdf](http://www.diva-portal.org/smash/get/diva2:916229/FULLTEXT01.pdf)
-
-
-* Video link
-
-[https://www.youtube.com/watch?v=fw1NtF192tA](https://www.youtube.com/watch?v=fw1NtF192tA)
-
-[https://www.youtube.com/watch?v=2kD8k4qUK1Y](https://www.youtube.com/watch?v=2kD8k4qUK1Y)
-
-[https://www.youtube.com/watch?v=REePuWXmjSY](https://www.youtube.com/watch?v=REePuWXmjSY)
-
-## Components And Sub Components
 
 ## REFERENCE LINKS:
 
-1.![http://shukra.cedt.iisc.ernet.in/wiki/images/1/1f/BlockDiagram.jpg](http://shukra.cedt.iisc.ernet.in/wiki/images/1/1f/BlockDiagram.jpg)
+1.[https://www.youtube.com/watch?v=fw1NtF192tA](https://www.youtube.com/watch?v=fw1NtF192tA)
 
-2.[https://www.youtube.com/watch?v=fw1NtF192tA](https://www.youtube.com/watch?v=fw1NtF192tA)
+2.[https://www.youtube.com/watch?v=2kD8k4qUK1Y](https://www.youtube.com/watch?v=2kD8k4qUK1Y)
 
-3[https://www.youtube.com/watch?v=2kD8k4qUK1Y](https://www.youtube.com/watch?v=2kD8k4qUK1Y)
+3..[http://www.diva-portal.org/smash/get/diva2:916229/FULLTEXT01.pdf](http://www.diva-portal.org/smash/get/diva2:916229/FULLTEXT01.pdf)
 
-4.[http://www.diva-portal.org/smash/get/diva2:916229/FULLTEXT01.pdf](http://www.diva-portal.org/smash/get/diva2:916229/FULLTEXT01.pdf)
+4.[http://ijareeie.com/upload/2018/june/12_Multifunctional.pdf](http://ijareeie.com/upload/2018/june/12_Multifunctional.pdf)
 
 5.[http://shukra.cedt.iisc.ernet.in/edwiki/Self_balancing_platform](http://shukra.cedt.iisc.ernet.in/edwiki/Self_balancing_platform)
 
