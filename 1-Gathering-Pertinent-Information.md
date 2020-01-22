@@ -108,7 +108,7 @@ Chassis:  Another place where you should not compromise is with your bots chassi
 ## Estemated Cost For Components
 |s no.|components|cost in rupees|
 |----|----|----|
-|1|Arduino Nano|500|
+|1|Arduino Nano|900|
 |2|MPU605|150|
 |3|Nema 17 Stepper Motor|490|
 |4|100mm wheels|80|
