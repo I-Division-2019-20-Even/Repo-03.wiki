@@ -102,7 +102,7 @@ Another place where you should not compromise is with your bots chassis. You can
 
 [https://www.youtube.com/watch?v=cjV-yDNdeOI](https://www.youtube.com/watch?v=cjV-yDNdeOI)
 
-## Estemated Cost For Components
+## Estimated Cost For Components
 |s no.|components|cost in rupees|
 |----|----|----|
 |1|Arduino uno|900|
