@@ -23,7 +23,13 @@
 |7.|Bluetooth modules|HC-05 6-pin|HC-05|Hc-06 RS232|-|
 
 # DESIGNS
+## DESIGN 1
+![https://github.com/I-Division-2019-20-Even/Repo-03/blob/master/expo_1.jpg](https://github.com/I-Division-2019-20-Even/Repo-03/blob/master/expo_1.jpg)
+## DESIGN 2
+
 ## DESIGN 3
 ![https://github.com/I-Division-2019-20-Even/Repo-03/blob/master/expo_3.jpg](https://github.com/I-Division-2019-20-Even/Repo-03/blob/master/expo_3.jpg)
-## DESIGN 4![https://github.com/I-Division-2019-20-Even/Repo-03/blob/master/expo_4.jpg](https://github.com/I-Division-2019-20-Even/Repo-03/blob/master/expo_4.jpg)
+## DESIGN 4
+![https://github.com/I-Division-2019-20-Even/Repo-03/blob/master/expo_4.jpg](https://github.com/I-Division-2019-20-Even/Repo-03/blob/master/expo_4.jpg)
+
 
