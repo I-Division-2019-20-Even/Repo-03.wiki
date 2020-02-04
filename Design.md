@@ -38,3 +38,5 @@ BEST CONCEPT SELECTED IS  Design 2.
    ||BALANCING||
    ||USE OF STANDARD PARTS||
    ||COST||
+## SELECTED DESIGN
+![https://github.com/I-Division-2019-20-Even/Repo-03/blob/master/expo_2.jpg](https://github.com/I-Division-2019-20-Even/Repo-03/blob/master/expo_2.jpg)
