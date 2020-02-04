@@ -1,5 +1,5 @@
 ## LIST OF FUNCTIONS
-|S No.|Functions|
+|S No.| Functions|
 |----|----|
 |1|Movement of bot in either direction|
 |2|Controlling the robot via wireless connection|
@@ -7,6 +7,9 @@
 |4|Accelerometer to sense the change in velocity of robot|
 |5|Gyroscope to sense the change in inclination of robot| 
 |6|Led Indication|
+
+## FUNCTION TREE
+
 ## MORPHOLOGICAL CHART
 |Sl.no|Functions|Mean1|Mean2|Mean3|Mean4|
 |---|---|---|---|---|-----|
