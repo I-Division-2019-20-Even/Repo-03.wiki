@@ -1,12 +1,3 @@
-|Sl.no|Functions|Mean1|Mean2|Mean3|Mean4|
-|---|---|---|---|---|-----|
-|1.|Accelerometer and Gyroscope sensor|ADXL345|MPU6050|ADXL335|-|
-|2.|To Move Robot and to balance platform|Servo motor |Stepper motor|DC motror|Gear DC motor|
-|3.|Motor Driver|L2931D|L2982A|A4988|ULN2003|
-|4.|Controller|Arduino Uno|Arduino Nano|Arduino Mini|Arduino Mega2560|
-|5.|Wheels|Rubber wheels|Plastic wheels|Moulded spoke wheels|-|
-|6.|Platform material|Plastic|Rubber|Fabric|Foam|
-|7.|Bluetooth modules|HC-05 6-pin|HC-05|Hc-06 RS232|-|
 ## LIST OF FUNCTIONS
 |S No.|Functions|
 |----|----|
@@ -16,3 +7,12 @@
 |4|Accelerometer to sense the change in velocity of robot|
 |5|Gyroscope to sense the change in inclination of robot| 
 |6|Led Indication|
+|Sl.no|Functions|Mean1|Mean2|Mean3|Mean4|
+|---|---|---|---|---|-----|
+|1.|Accelerometer and Gyroscope sensor|ADXL345|MPU6050|ADXL335|-|
+|2.|To Move Robot and to balance platform|Servo motor |Stepper motor|DC motror|Gear DC motor|
+|3.|Motor Driver|L2931D|L2982A|A4988|ULN2003|
+|4.|Controller|Arduino Uno|Arduino Nano|Arduino Mini|Arduino Mega2560|
+|5.|Wheels|Rubber wheels|Plastic wheels|Moulded spoke wheels|-|
+|6.|Platform material|Plastic|Rubber|Fabric|Foam|
+|7.|Bluetooth modules|HC-05 6-pin|HC-05|Hc-06 RS232|-|
