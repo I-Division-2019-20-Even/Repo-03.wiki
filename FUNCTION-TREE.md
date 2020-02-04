@@ -21,3 +21,8 @@
 |5.|Wheels|Rubber wheels|Plastic wheels|Moulded spoke wheels|-|
 |6.|Platform material|Plastic|Rubber|Fabric|Foam|
 |7.|Bluetooth modules|HC-05 6-pin|HC-05|Hc-06 RS232|-|
+
+# DESIGNS
+## DESIGN 3
+![https://github.com/I-Division-2019-20-Even/Repo-03/blob/master/expo_3.jpg](https://github.com/I-Division-2019-20-Even/Repo-03/blob/master/expo_3.jpg)
+
