@@ -7,6 +7,7 @@
 |4|Accelerometer to sense the change in velocity of robot|
 |5|Gyroscope to sense the change in inclination of robot| 
 |6|Led Indication|
+## MORPHOLOGICAL CHART
 |Sl.no|Functions|Mean1|Mean2|Mean3|Mean4|
 |---|---|---|---|---|-----|
 |1.|Accelerometer and Gyroscope sensor|ADXL345|MPU6050|ADXL335|-|
