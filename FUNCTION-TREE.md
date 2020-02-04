@@ -26,6 +26,7 @@
 ## DESIGN 1
 ![https://github.com/I-Division-2019-20-Even/Repo-03/blob/master/expo_1.jpg](https://github.com/I-Division-2019-20-Even/Repo-03/blob/master/expo_1.jpg)
 ## DESIGN 2
+![https://github.com/I-Division-2019-20-Even/Repo-03/blob/master/expo_2.jpg](https://github.com/I-Division-2019-20-Even/Repo-03/blob/master/expo_2.jpg)
 
 ## DESIGN 3
 ![https://github.com/I-Division-2019-20-Even/Repo-03/blob/master/expo_3.jpg](https://github.com/I-Division-2019-20-Even/Repo-03/blob/master/expo_3.jpg)
