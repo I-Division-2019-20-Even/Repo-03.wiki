@@ -119,8 +119,6 @@ Servo motor is very easy to operate and has internal feedback mechanism so no ex
 
 3..[http://www.diva-portal.org/smash/get/diva2:916229/FULLTEXT01.pdf](http://www.diva-portal.org/smash/get/diva2:916229/FULLTEXT01.pdf)
 
-4.[http://ijareeie.com/upload/2018/june/12_Multifunctional.pdf](http://ijareeie.com/upload/2018/june/12_Multifunctional.pdf)
+4.[http://shukra.cedt.iisc.ernet.in/edwiki/Self_balancing_platform](http://shukra.cedt.iisc.ernet.in/edwiki/Self_balancing_platform)
 
-5.[http://shukra.cedt.iisc.ernet.in/edwiki/Self_balancing_platform](http://shukra.cedt.iisc.ernet.in/edwiki/Self_balancing_platform)
-
-6[https://www.youtube.com/watch?v=REePuWXmjSY](https://www.youtube.com/watch?v=REePuWXmjSY)
+5.[https://www.youtube.com/watch?v=REePuWXmjSY](https://www.youtube.com/watch?v=REePuWXmjSY)
