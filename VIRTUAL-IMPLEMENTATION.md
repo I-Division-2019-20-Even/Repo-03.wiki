@@ -18,7 +18,7 @@
 ## BILL OF MATERIALS
 |S.NO.|PART NAME|MATERIAL WITH WHICH THE PART IS MADE UP OF|DESCRIPITION|QUANTITY|price|
 |----|----|----|----|---|---|
-|1|Main body|Foam Sheet|High density(10mm)||
+|1|Main body|Foam Sheet|High density(10mm)|1||
 |2|DC Motor|-|12V 45rpm	|4||
 |3|Servo|-|SG 90|2||
 |4|Arduino|-|ARDUINO MEGA 2560|1||
