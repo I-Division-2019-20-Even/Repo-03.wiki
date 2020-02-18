@@ -4,6 +4,11 @@
 
 ## SUB SYSTEM 2: MOTION
 1]![wheels](https://github.com/I-Division-2019-20-Even/Repo-03/blob/master/Screenshot%20(18).png?raw=true)
+
+
+2]![B2](https://github.com/I-Division-2019-20-Even/Repo-03/blob/master/Screenshot%20(19).png?raw=true)
+
+
 ## FLOW CHART
 ### 1] BALANCING 
 ![AA](https://github.com/I-Division-2019-20-Even/Repo-03/blob/master/Flowchart%20of%20platform.jpg)
