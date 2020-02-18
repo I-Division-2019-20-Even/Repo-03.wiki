@@ -1,8 +1,10 @@
 # VIRTUAL IMPLEMENTATION
-## SUB SYSTEM 1: BALANCING
+## SUB SYSTEM 1: BALANCING UNIT
 1]![A1](https://github.com/I-Division-2019-20-Even/Repo-03/blob/master/Screenshot%20(21).png)
 
-## SUB SYSTEM 2: MOTION
+2]![A2](https://github.com/I-Division-2019-20-Even/Repo-03/blob/master/Screenshot%20(20).png?raw=true)
+
+## SUB SYSTEM 2: MOTIONAL UNIT
 1]![wheels](https://github.com/I-Division-2019-20-Even/Repo-03/blob/master/Screenshot%20(18).png?raw=true)
 
 
@@ -10,14 +12,14 @@
 
 
 ## FLOW CHART
-### 1] BALANCING 
+### 1] BALANCING UNIT 
 ![AA](https://github.com/I-Division-2019-20-Even/Repo-03/blob/master/Flowchart%20of%20platform.jpg)
-### 2] MOTION
+### 2] MOTIONAL UNIT
 ![BB](https://github.com/I-Division-2019-20-Even/Repo-03/blob/master/WhatsApp%20Image%202020-02-18%20at%2010.55.51%20PM.jpeg)
 ## CIRCUIT
-### 1] BALANCING 
+### 1] BALANCING UNIT
 ![aaaaa](https://github.com/I-Division-2019-20-Even/Repo-03/blob/master/WhatsApp%20Image%202020-02-18%20at%2010.12.47%20PM.jpeg)
-### 2] MOTION
+### 2] MOTIONAL UNIT
 ![bbbb](https://github.com/I-Division-2019-20-Even/Repo-03/blob/master/WhatsApp%20Image%202020-02-18%20at%2010.12.48%20PM.jpeg)
 ## 3-D MODEL
 ![L1](https://github.com/I-Division-2019-20-Even/Repo-03/blob/master/Screenshot%20(22).png)
@@ -36,4 +38,4 @@
 |7|Bluetooth module|-|HC05/06|1||
 |8|Jumper wire|-|Male to Female|40||
 |9|Balancing platform|Acrylic sheet||3||
-|10|SUPPORT RODS|STEEL|8MM|4||
+|10|Support rods|STEEL|8MM|4||
