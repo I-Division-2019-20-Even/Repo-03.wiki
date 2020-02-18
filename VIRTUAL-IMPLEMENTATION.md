@@ -22,6 +22,8 @@
 ## 3-D MODEL
 ![L1](https://github.com/I-Division-2019-20-Even/Repo-03/blob/master/Screenshot%20(22).png)
 
+![L2](https://github.com/I-Division-2019-20-Even/Repo-03/blob/master/Screenshot%20(23).png?raw=true)
+
 ## BILL OF MATERIALS
 |S.NO.|PART NAME|MATERIAL WITH WHICH THE PART IS MADE UP OF|DESCRIPITION|QUANTITY|price|
 |----|----|----|----|---|---|
