@@ -36,3 +36,4 @@
 |7|Bluetooth module|-|HC05/06|1||
 |8|Jumper wire|-|Male to Female|40||
 |9|Balancing platform|Acrylic sheet||3||
+|10|SUPPORT RODS|STEEL|8MM|4||
