@@ -1,0 +1,23 @@
+# VIRTUAL IMPLEMENTATION
+## SUB SYSTEM 1: BALANCING
+
+## SUB SYSTEM 2: MOTION
+
+## FLOW CHART
+
+## CIRCUIT
+
+## 3-D MODEL
+
+## BILL OF MATERIALS
+|S.NO.|PART NAME|MATERIAL WITH WHICH THE PART IS MADE UP OF|DESCRIPITION|QUANTITY|price|
+|----|----|----|----|---|---|
+|1|Main body|Foam Sheet|High density(10mm)||
+|2|DC Motor|-|12V 45rpm	|4||
+|3|Servo|-|SG 90|2||
+|4|Arduino|-|ARDUINO MEGA 2560|1||
+|5|Wheel|Rubber|40*20|4||
+|6|Bread Board|-|-|1||
+|7|Bluetooth module|-|HC05/06|1||
+|8|Jumper wire|-|Male to Female|40||
+|9|Balancing platform|Acrylic sheet||3||
