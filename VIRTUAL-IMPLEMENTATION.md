@@ -7,7 +7,7 @@
 ### 1] BALANCING 
 ![AA](https://github.com/I-Division-2019-20-Even/Repo-03/blob/master/Flowchart%20of%20platform.jpg)
 ### 2] MOTION
-
+![BB](https://github.com/I-Division-2019-20-Even/Repo-03/blob/master/WhatsApp%20Image%202020-02-18%20at%2010.55.51%20PM.jpeg)
 ## CIRCUIT
 ### 1] BALANCING 
 ![aaaaa](https://github.com/I-Division-2019-20-Even/Repo-03/blob/master/WhatsApp%20Image%202020-02-18%20at%2010.12.47%20PM.jpeg)
