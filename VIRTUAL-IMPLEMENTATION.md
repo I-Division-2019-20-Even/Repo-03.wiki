@@ -7,6 +7,7 @@
 
 ## CIRCUIT
 
+![aaaaa](https://github.com/I-Division-2019-20-Even/Repo-03/blob/master/WhatsApp%20Image%202020-02-18%20at%2010.12.47%20PM.jpeg)
 ## 3-D MODEL
 
 ## BILL OF MATERIALS
