@@ -39,3 +39,5 @@
 |8|Jumper wire|-|Male to Female|40||
 |9|Balancing platform|Acrylic sheet||3||
 |10|Support rods|STEEL|8MM|4||
+
+## MPU6050 SENSOR
