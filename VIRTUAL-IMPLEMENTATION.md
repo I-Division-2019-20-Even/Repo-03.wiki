@@ -40,4 +40,13 @@
 |9|Balancing platform|Acrylic sheet||3||
 |10|Support rods|STEEL|8MM|4||
 
-## MPU6050 SENSOR
+## MPU6050 SENSOR SUMMARY
+Power supply: 3~5V Onboard regulator
+
+Communication mode: standard IIC communication protocol
+
+Chip built-in 16bit AD converter, 16bit data output
+
+Gyroscopes range: +/-250 +/-500 +/-1000 +/-2000 degree/sec
+
+Pin pitch: 2.54mm
