@@ -39,7 +39,7 @@
 |8|Jumper wire|-|Male to Female|40||
 |9|Balancing platform|Acrylic sheet||3||
 |10|Support rods|STEEL|8MM|4||
-
+|11|MPU6050 sensor|-| 6-axis Motion Tracking Device|1||
 ## MPU6050 SENSOR SUMMARY
 >MPU6050 sensor module is complete 6-axis Motion Tracking Device
 
