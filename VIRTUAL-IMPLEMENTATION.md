@@ -51,5 +51,7 @@
 
 >The gyroscope present in MPU6050 can detect rotation about the three axises  X, Y, Z. Coriolis effect causes a vibration when the gyros are rotated about any of the axes. These vibrations are picked up by the capacitor. The signal produced is then amplified,  demodulated and filtered to produce a voltage that is proportional to the angular rate. This voltage is then digitized using ADC’s
 
->module has a built-in 16-bit ADC which provides great accuracy
+>Module has a built-in 16-bit ADC 
+
+>Consists of I2C communication type which includes serial data and serial clock
 
