@@ -31,14 +31,14 @@
 |----|----|----|----|---|---|
 |1|Main body|Foam Sheet|High density(10mm)|1||
 |2|DC Motor|-|12V 200rpm	|4|RS600|
-|3|Servo|-|SG 90|2||
-|4|Arduino|-|ARDUINO MEGA 2560|1||
-|5|Wheel|Rubber|DIAMETER 9CM|4||
+|3|Servo|-|SG 90|2|RS400|
+|4|Arduino|-|ARDUINO MEGA 2560|1|RS900|
+|5|Wheel|Rubber|DIAMETER 9CM|4|RS200|
 |6|Bread Board|-|400points solderless breadboard|1|99|
-|7|Bluetooth module|-|HC05/06|1||
+|7|Bluetooth module|-|HC05/06|1|RS230|
 |8|Jumper wire|-|Male to Female|40||
-|9|Balancing platform|Acrylic sheet||3||
-|10|Support rods|STEEL|8MM|4|RS|
+|9|Balancing platform|Acrylic sheet||3|-|
+|10|Support rods|STEEL|8MM|4|-|
 |11|MPU6050 sensor|-| 6-axis Motion Tracking Device|1|RS150|
 ## MPU6050 SENSOR SUMMARY
 >MPU6050 sensor module is complete 6-axis Motion Tracking Device
