@@ -41,12 +41,5 @@
 |10|Support rods|STEEL|8MM|4||
 
 ## MPU6050 SENSOR SUMMARY
-Power supply: 3~5V Onboard regulator
-
-Communication mode: standard IIC communication protocol
-
-Chip built-in 16bit AD converter, 16bit data output
-
-Gyroscopes range: +/-250 +/-500 +/-1000 +/-2000 degree/sec
-
-Pin pitch: 2.54mm
+>MPU6050 sensor module is complete 6-axis Motion Tracking Device
+>It combines 3-axis Gyroscope, 3-axis Accelerometer and Digital Motion Processor all in small package
