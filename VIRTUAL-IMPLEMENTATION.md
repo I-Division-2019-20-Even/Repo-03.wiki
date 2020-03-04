@@ -15,7 +15,7 @@
 ### 1] BALANCING UNIT 
 ![AA](https://github.com/I-Division-2019-20-Even/Repo-03/blob/master/Flowchart%20of%20platform.jpg)
 ### 2] MOTIONAL UNIT
-![BB](https://github.com/I-Division-2019-20-Even/Repo-03/blob/master/WhatsApp%20Image%202020-02-18%20at%2010.55.51%20PM.jpeg)
+![https://user-images.githubusercontent.com/60042907/75842347-08406f80-5df6-11ea-8e23-7899d03fe667.png](https://user-images.githubusercontent.com/60042907/75842347-08406f80-5df6-11ea-8e23-7899d03fe667.png)
 ## CIRCUIT
 ### 1] BALANCING UNIT
 ![aaaaa](https://github.com/I-Division-2019-20-Even/Repo-03/blob/master/WhatsApp%20Image%202020-02-18%20at%2010.12.47%20PM.jpeg)
