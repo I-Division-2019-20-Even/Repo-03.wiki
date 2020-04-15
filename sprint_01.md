@@ -6,6 +6,11 @@
 
 2.![https://github.com/I-Division-2019-20-Even/Repo-03/blob/master/Screenshot%20(18).png?raw=true](https://github.com/I-Division-2019-20-Even/Repo-03/blob/master/Screenshot%20(18).png?raw=true)
 
+## FLOW CHART
+
+### 1] MOTIONAL UNIT
+![https://user-images.githubusercontent.com/60042907/75842347-08406f80-5df6-11ea-8e23-7899d03fe667.png](https://user-images.githubusercontent.com/60042907/75842347-08406f80-5df6-11ea-8e23-7899d03fe667.png)
+
 ## CIRCUIT
 
 ![bbbb](https://github.com/I-Division-2019-20-Even/Repo-03/blob/master/WhatsApp%20Image%202020-02-18%20at%2010.12.48%20PM.jpeg)
