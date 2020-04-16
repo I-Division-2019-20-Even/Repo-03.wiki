@@ -25,4 +25,4 @@
 |5|Bread Board|-|400points solderless breadboard|1|RS99|
 |6|Bluetooth module|-|HC05/06|1|RS230|
 |7|Jumper wire|-|Male to Female|40|RS60|
-|8|Support rods|STEEL|8MM|4|-|
+
