@@ -1,6 +1,6 @@
 # SUBSYSTEM:BALANCING UNIT
 
-##3-D  MODEL
+## 3-D  MODEL
 1]![A1](https://github.com/I-Division-2019-20-Even/Repo-03/blob/master/Screenshot%20(21).png)
 
 2]![A2](https://github.com/I-Division-2019-20-Even/Repo-03/blob/master/Screenshot%20(20).png?raw=true)
